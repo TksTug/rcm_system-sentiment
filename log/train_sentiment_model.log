@@ -1,0 +1,566 @@
+2025-11-16 21:59:06,359 - INFO - Sentiment training workflow started
+2025-11-16 22:06:07,126 - INFO - Sentiment training workflow started
+2025-11-16 22:09:41,736 - INFO - Loaded 3,826 labeled rows (pos/neg)
+2025-11-16 22:14:34,469 - INFO - Sentiment training workflow started
+2025-11-16 22:14:37,148 - INFO - Loaded 3,828 labeled rows (pos/neg)
+2025-11-16 22:18:52,282 - INFO - Sentiment training workflow started
+2025-11-16 22:18:55,399 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-16 22:18:57,577 - INFO - Train size: 2,676 | Test size: 1,148
+2025-11-16 22:19:25,351 - INFO - Train size: 3,059 | Test size: 765
+2025-11-16 22:19:30,637 - INFO - Training model svm
+2025-11-16 22:19:30,794 - INFO - SVM accuracy: 0.8144
+2025-11-16 22:19:30,839 - INFO - Training model logistic
+2025-11-16 22:19:30,977 - INFO - LOGISTIC accuracy: 0.8275
+2025-11-16 22:19:31,026 - INFO - Training model naive_bayes
+2025-11-16 22:19:31,156 - INFO - NAIVE_BAYES accuracy: 0.8144
+2025-11-16 22:19:31,205 - INFO - Training model random_forest
+2025-11-16 22:19:35,560 - INFO - RANDOM_FOREST accuracy: 0.8235
+2025-11-16 22:19:35,671 - INFO - Training model knn
+2025-11-16 22:19:35,840 - INFO - KNN accuracy: 0.4667
+2025-11-16 22:20:09,112 - INFO - Train size: 2,676 | Test size: 1,148
+2025-11-16 22:20:11,952 - INFO - Training model svm
+2025-11-16 22:20:12,096 - INFO - SVM accuracy: 0.8171
+2025-11-16 22:20:12,145 - INFO - Training model logistic
+2025-11-16 22:20:12,259 - INFO - LOGISTIC accuracy: 0.8301
+2025-11-16 22:20:12,310 - INFO - Training model naive_bayes
+2025-11-16 22:20:12,429 - INFO - NAIVE_BAYES accuracy: 0.8179
+2025-11-16 22:20:12,475 - INFO - Training model random_forest
+2025-11-16 22:20:16,360 - INFO - RANDOM_FOREST accuracy: 0.8145
+2025-11-16 22:20:16,508 - INFO - Training model knn
+2025-11-16 22:20:16,704 - INFO - KNN accuracy: 0.4686
+2025-11-16 22:21:33,258 - INFO - Train size: 3,059 | Test size: 765
+2025-11-16 22:21:35,340 - INFO - Training model svm
+2025-11-16 22:21:35,463 - INFO - SVM accuracy: 0.8144
+2025-11-16 22:21:35,511 - INFO - Training model logistic
+2025-11-16 22:21:35,646 - INFO - LOGISTIC accuracy: 0.8275
+2025-11-16 22:21:35,707 - INFO - Training model naive_bayes
+2025-11-16 22:21:35,838 - INFO - NAIVE_BAYES accuracy: 0.8144
+2025-11-16 22:21:35,883 - INFO - Training model random_forest
+2025-11-16 22:21:40,649 - INFO - RANDOM_FOREST accuracy: 0.8235
+2025-11-16 22:21:40,788 - INFO - Training model knn
+2025-11-16 22:21:40,984 - INFO - KNN accuracy: 0.4667
+2025-11-17 00:18:15,478 - INFO - Sentiment training workflow started
+2025-11-17 00:18:17,198 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-17 00:18:20,792 - INFO - Train size: 3,059 | Test size: 765
+2025-11-17 00:18:23,091 - INFO - Train size: 3,059 | Test size: 765
+2025-11-17 00:18:27,490 - INFO - Training model svm
+2025-11-17 00:18:27,627 - INFO - SVM accuracy: 0.8144
+2025-11-17 00:18:27,671 - INFO - Training model logistic
+2025-11-17 00:18:27,816 - INFO - LOGISTIC accuracy: 0.8275
+2025-11-17 00:18:27,868 - INFO - Training model naive_bayes
+2025-11-17 00:18:28,010 - INFO - NAIVE_BAYES accuracy: 0.8144
+2025-11-17 00:18:28,060 - INFO - Training model random_forest
+2025-11-17 00:18:33,510 - INFO - RANDOM_FOREST accuracy: 0.8235
+2025-11-17 00:18:33,663 - INFO - Training model knn
+2025-11-17 00:18:33,866 - INFO - KNN accuracy: 0.4667
+2025-11-17 23:12:31,488 - INFO - Sentiment training workflow started
+2025-11-17 23:12:31,599 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-17 23:12:31,849 - INFO - Train size: 2,676 | Test size: 1,148
+2025-11-17 23:12:31,889 - INFO - Training model svm
+2025-11-17 23:12:32,041 - INFO - SVM accuracy: 0.8171
+2025-11-17 23:12:32,102 - INFO - Training model logistic
+2025-11-17 23:12:32,252 - INFO - LOGISTIC accuracy: 0.8301
+2025-11-17 23:12:32,324 - INFO - Training model naive_bayes
+2025-11-17 23:12:32,474 - INFO - NAIVE_BAYES accuracy: 0.8179
+2025-11-17 23:12:32,534 - INFO - Training model random_forest
+2025-11-17 23:12:37,227 - INFO - RANDOM_FOREST accuracy: 0.8145
+2025-11-17 23:12:37,382 - INFO - Training model knn
+2025-11-17 23:12:37,638 - INFO - KNN accuracy: 0.4686
+2025-11-17 23:17:21,208 - INFO - Sentiment training workflow started
+2025-11-17 23:17:21,268 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-17 23:17:21,480 - INFO - Train size: 2,676 | Test size: 1,148
+2025-11-17 23:17:21,491 - INFO - Training model svm
+2025-11-17 23:17:21,539 - INFO - SVM accuracy: 0.8171
+2025-11-17 23:17:21,578 - INFO - Training model logistic
+2025-11-17 23:17:21,632 - INFO - LOGISTIC accuracy: 0.8301
+2025-11-17 23:17:21,673 - INFO - Training model naive_bayes
+2025-11-17 23:17:21,726 - INFO - NAIVE_BAYES accuracy: 0.8049
+2025-11-17 23:17:21,760 - INFO - Training model random_forest
+2025-11-17 23:17:22,971 - INFO - RANDOM_FOREST accuracy: 0.8232
+2025-11-17 23:17:23,038 - INFO - Training model knn
+2025-11-17 23:17:23,149 - INFO - KNN accuracy: 0.5897
+2025-11-17 23:21:56,126 - INFO - Sentiment training workflow started
+2025-11-17 23:21:56,174 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-17 23:21:56,395 - INFO - Train size: 2,676 | Test size: 1,148
+2025-11-17 23:21:56,406 - INFO - Training model svm
+2025-11-17 23:21:56,515 - INFO - SVM accuracy: 0.8223
+2025-11-17 23:21:56,577 - INFO - Training model logistic
+2025-11-17 23:21:56,719 - INFO - LOGISTIC accuracy: 0.8206
+2025-11-17 23:21:56,790 - INFO - Training model naive_bayes
+2025-11-17 23:21:56,911 - INFO - NAIVE_BAYES accuracy: 0.7970
+2025-11-17 23:21:56,979 - INFO - Training model random_forest
+2025-11-17 23:22:01,528 - INFO - RANDOM_FOREST accuracy: 0.8223
+2025-11-17 23:22:01,668 - INFO - Training model knn
+2025-11-17 23:22:01,869 - INFO - KNN accuracy: 0.4172
+2025-11-17 23:27:00,751 - INFO - Sentiment training workflow started
+2025-11-17 23:27:00,797 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-17 23:27:00,978 - INFO - Train size: 3,059 | Test size: 765
+2025-11-17 23:27:01,013 - INFO - Training model svm
+2025-11-17 23:27:01,145 - INFO - SVM accuracy: 0.8157
+2025-11-17 23:27:01,209 - INFO - Training model logistic
+2025-11-17 23:27:01,359 - INFO - LOGISTIC accuracy: 0.8209
+2025-11-17 23:27:01,428 - INFO - Training model naive_bayes
+2025-11-17 23:27:01,549 - INFO - NAIVE_BAYES accuracy: 0.8000
+2025-11-17 23:27:01,606 - INFO - Training model random_forest
+2025-11-17 23:27:07,200 - INFO - RANDOM_FOREST accuracy: 0.8275
+2025-11-17 23:27:07,351 - INFO - Training model knn
+2025-11-17 23:27:07,537 - INFO - KNN accuracy: 0.4209
+2025-11-17 23:30:38,174 - INFO - Sentiment training workflow started
+2025-11-17 23:30:38,229 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-17 23:30:38,441 - INFO - Train size: 3,059 | Test size: 765
+2025-11-17 23:30:38,476 - INFO - Training model svm
+2025-11-17 23:30:38,677 - INFO - SVM accuracy: 0.8157
+2025-11-17 23:30:38,750 - INFO - Training model logistic
+2025-11-17 23:30:38,896 - INFO - LOGISTIC accuracy: 0.8209
+2025-11-17 23:30:38,957 - INFO - Training model naive_bayes
+2025-11-17 23:30:39,092 - INFO - NAIVE_BAYES accuracy: 0.8000
+2025-11-17 23:30:39,160 - INFO - Training model random_forest
+2025-11-17 23:30:45,009 - INFO - RANDOM_FOREST accuracy: 0.8275
+2025-11-17 23:30:45,208 - INFO - Training model knn
+2025-11-17 23:30:45,429 - INFO - KNN accuracy: 0.4209
+2025-11-17 23:38:41,486 - INFO - Sentiment training workflow started
+2025-11-17 23:38:41,602 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-17 23:38:42,105 - INFO - Train size: 3,059 | Test size: 765
+2025-11-17 23:38:42,134 - INFO - Training model svm
+2025-11-17 23:38:42,529 - INFO - SVM accuracy: 0.8222
+2025-11-17 23:38:42,679 - INFO - Training model logistic
+2025-11-17 23:38:43,083 - INFO - LOGISTIC accuracy: 0.8235
+2025-11-17 23:38:43,225 - INFO - Training model naive_bayes
+2025-11-17 23:38:43,581 - INFO - NAIVE_BAYES accuracy: 0.8013
+2025-11-17 23:38:43,714 - INFO - Training model random_forest
+2025-11-17 23:38:56,915 - INFO - RANDOM_FOREST accuracy: 0.8209
+2025-11-17 23:38:57,317 - INFO - Training model knn
+2025-11-17 23:38:57,840 - INFO - KNN accuracy: 0.4301
+2025-11-17 23:39:10,632 - INFO - Sentiment training workflow started
+2025-11-17 23:39:10,752 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-17 23:39:11,303 - INFO - Train size: 3,059 | Test size: 765
+2025-11-17 23:39:11,335 - INFO - Training model svm
+2025-11-17 23:39:11,792 - INFO - SVM accuracy: 0.8157
+2025-11-17 23:39:11,978 - INFO - Training model logistic
+2025-11-17 23:39:12,386 - INFO - LOGISTIC accuracy: 0.8209
+2025-11-17 23:39:12,560 - INFO - Training model naive_bayes
+2025-11-17 23:39:12,932 - INFO - NAIVE_BAYES accuracy: 0.8000
+2025-11-17 23:39:13,099 - INFO - Training model random_forest
+2025-11-17 23:39:26,972 - INFO - RANDOM_FOREST accuracy: 0.8275
+2025-11-17 23:39:27,537 - INFO - Training model knn
+2025-11-17 23:39:28,053 - INFO - KNN accuracy: 0.4209
+2025-11-17 23:39:40,934 - INFO - Sentiment training workflow started
+2025-11-17 23:39:41,050 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-17 23:39:41,589 - INFO - Train size: 3,059 | Test size: 765
+2025-11-17 23:39:41,619 - INFO - Training model svm
+2025-11-17 23:39:42,040 - INFO - SVM accuracy: 0.8157
+2025-11-17 23:39:42,223 - INFO - Training model logistic
+2025-11-17 23:39:42,659 - INFO - LOGISTIC accuracy: 0.8209
+2025-11-17 23:39:42,835 - INFO - Training model naive_bayes
+2025-11-17 23:39:43,297 - INFO - NAIVE_BAYES accuracy: 0.8000
+2025-11-17 23:39:43,491 - INFO - Training model random_forest
+2025-11-17 23:39:58,282 - INFO - RANDOM_FOREST accuracy: 0.8275
+2025-11-17 23:39:58,701 - INFO - Training model knn
+2025-11-17 23:39:59,280 - INFO - KNN accuracy: 0.4418
+2025-11-17 23:40:37,910 - INFO - Sentiment training workflow started
+2025-11-17 23:40:38,037 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-17 23:40:38,561 - INFO - Train size: 3,059 | Test size: 765
+2025-11-17 23:40:38,580 - INFO - Training model svm
+2025-11-17 23:40:38,951 - INFO - SVM accuracy: 0.8157
+2025-11-17 23:40:39,121 - INFO - Training model logistic
+2025-11-17 23:40:39,548 - INFO - LOGISTIC accuracy: 0.8209
+2025-11-17 23:40:39,719 - INFO - Training model naive_bayes
+2025-11-17 23:40:40,103 - INFO - NAIVE_BAYES accuracy: 0.8000
+2025-11-17 23:40:40,279 - INFO - Training model random_forest
+2025-11-17 23:40:54,004 - INFO - RANDOM_FOREST accuracy: 0.8275
+2025-11-17 23:40:54,419 - INFO - Training model knn
+2025-11-17 23:40:54,896 - INFO - KNN accuracy: 0.4967
+2025-11-17 23:41:19,400 - INFO - Sentiment training workflow started
+2025-11-17 23:41:19,532 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-17 23:41:20,030 - INFO - Train size: 3,059 | Test size: 765
+2025-11-17 23:41:20,049 - INFO - Training model svm
+2025-11-17 23:41:20,441 - INFO - SVM accuracy: 0.8157
+2025-11-17 23:41:20,631 - INFO - Training model logistic
+2025-11-17 23:41:21,050 - INFO - LOGISTIC accuracy: 0.8209
+2025-11-17 23:41:21,228 - INFO - Training model naive_bayes
+2025-11-17 23:41:21,597 - INFO - NAIVE_BAYES accuracy: 0.8000
+2025-11-17 23:41:21,766 - INFO - Training model random_forest
+2025-11-17 23:41:35,134 - INFO - RANDOM_FOREST accuracy: 0.8275
+2025-11-17 23:41:35,506 - INFO - Training model knn
+2025-11-17 23:41:35,927 - INFO - KNN accuracy: 0.4967
+2025-11-17 23:43:35,859 - INFO - Sentiment training workflow started
+2025-11-17 23:43:35,969 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-17 23:43:36,408 - INFO - Train size: 3,059 | Test size: 765
+2025-11-17 23:43:36,425 - INFO - Training model svm
+2025-11-17 23:43:36,768 - INFO - SVM accuracy: 0.8157
+2025-11-17 23:43:36,932 - INFO - Training model logistic
+2025-11-17 23:43:37,294 - INFO - LOGISTIC accuracy: 0.8209
+2025-11-17 23:43:37,452 - INFO - Training model naive_bayes
+2025-11-17 23:43:37,778 - INFO - NAIVE_BAYES accuracy: 0.8000
+2025-11-17 23:43:37,932 - INFO - Training model random_forest
+2025-11-17 23:43:50,083 - INFO - RANDOM_FOREST accuracy: 0.8275
+2025-11-17 23:43:50,471 - INFO - Training model knn
+2025-11-17 23:43:50,904 - INFO - KNN accuracy: 0.4967
+2025-11-17 23:45:30,736 - INFO - Sentiment training workflow started
+2025-11-17 23:45:30,845 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-17 23:45:31,273 - INFO - Train size: 3,059 | Test size: 765
+2025-11-17 23:45:31,301 - INFO - Training model svm
+2025-11-17 23:45:31,669 - INFO - SVM accuracy: 0.8157
+2025-11-17 23:45:31,818 - INFO - Training model logistic
+2025-11-17 23:45:32,193 - INFO - LOGISTIC accuracy: 0.8209
+2025-11-17 23:45:32,347 - INFO - Training model naive_bayes
+2025-11-17 23:45:32,679 - INFO - NAIVE_BAYES accuracy: 0.8000
+2025-11-17 23:45:32,859 - INFO - Training model random_forest
+2025-11-17 23:45:44,966 - INFO - RANDOM_FOREST accuracy: 0.8275
+2025-11-17 23:45:45,356 - INFO - Training model knn
+2025-11-17 23:45:45,826 - INFO - KNN accuracy: 0.4209
+2025-11-18 00:30:56,907 - INFO - Sentiment training workflow started
+2025-11-18 00:30:56,955 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-18 00:30:57,137 - INFO - Train size: 3,059 | Test size: 765
+2025-11-18 00:30:57,157 - INFO - Training model svm
+2025-11-18 00:30:57,268 - INFO - SVM accuracy: 0.8157
+2025-11-18 00:30:57,323 - INFO - Training model logistic
+2025-11-18 00:30:57,440 - INFO - LOGISTIC accuracy: 0.8209
+2025-11-18 00:30:57,494 - INFO - Training model naive_bayes
+2025-11-18 00:30:57,596 - INFO - NAIVE_BAYES accuracy: 0.8000
+2025-11-18 00:30:57,650 - INFO - Training model random_forest
+2025-11-18 00:31:02,458 - INFO - RANDOM_FOREST accuracy: 0.8275
+2025-11-18 00:31:02,596 - INFO - Training model knn
+2025-11-18 00:31:02,757 - INFO - KNN accuracy: 0.4967
+2025-11-20 20:53:56,592 - INFO - Sentiment training workflow started
+2025-11-20 20:53:56,703 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-20 20:53:57,149 - INFO - Train size: 3,059 | Test size: 765
+2025-11-20 20:53:57,164 - INFO - Training model svm
+2025-11-20 20:53:57,460 - INFO - SVM accuracy: 0.8157
+2025-11-20 20:53:57,587 - INFO - Training model logistic
+2025-11-20 20:53:57,885 - INFO - LOGISTIC accuracy: 0.8209
+2025-11-20 20:53:58,000 - INFO - Training model naive_bayes
+2025-11-20 20:53:58,292 - INFO - NAIVE_BAYES accuracy: 0.8000
+2025-11-20 20:53:58,395 - INFO - Training model random_forest
+2025-11-20 20:54:04,725 - INFO - RANDOM_FOREST accuracy: 0.8275
+2025-11-20 20:54:04,892 - INFO - Training model knn
+2025-11-20 20:54:05,103 - INFO - KNN accuracy: 0.4967
+2025-11-20 21:29:53,855 - INFO - Sentiment training workflow started
+2025-11-20 21:29:56,277 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-20 21:30:06,041 - INFO - Train size: 3,059 | Test size: 765
+2025-11-20 21:30:10,716 - INFO - Training model svm
+2025-11-20 21:30:10,863 - INFO - SVM accuracy: 0.8157
+2025-11-20 21:30:10,936 - INFO - Training model logistic
+2025-11-20 21:30:11,079 - INFO - LOGISTIC accuracy: 0.8209
+2025-11-20 21:30:11,140 - INFO - Training model naive_bayes
+2025-11-20 21:30:11,270 - INFO - NAIVE_BAYES accuracy: 0.8000
+2025-11-20 21:30:11,339 - INFO - Training model random_forest
+2025-11-20 21:30:17,091 - INFO - RANDOM_FOREST accuracy: 0.8275
+2025-11-20 21:30:17,271 - INFO - Training model knn
+2025-11-20 21:30:17,443 - INFO - KNN accuracy: 0.4967
+2025-11-20 21:37:53,587 - INFO - Sentiment training workflow started
+2025-11-20 21:37:53,678 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-20 21:37:57,440 - INFO - Train size: 3,060 | Test size: 765
+2025-11-20 21:37:57,452 - INFO - Training model svm
+2025-11-20 21:37:57,662 - INFO - SVM accuracy: 0.8013
+2025-11-20 21:37:57,763 - INFO - Training model logistic
+2025-11-20 21:37:58,015 - INFO - LOGISTIC accuracy: 0.8157
+2025-11-20 21:37:58,105 - INFO - Training model naive_bayes
+2025-11-20 21:37:58,321 - INFO - NAIVE_BAYES accuracy: 0.8170
+2025-11-20 21:37:58,411 - INFO - Training model random_forest
+2025-11-20 21:38:07,995 - INFO - RANDOM_FOREST accuracy: 0.7961
+2025-11-20 21:38:08,253 - INFO - Training model knn
+2025-11-20 21:38:08,553 - INFO - KNN accuracy: 0.4850
+2025-11-20 22:36:00,673 - INFO - Sentiment training workflow started
+2025-11-20 22:36:00,743 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-20 22:36:01,464 - INFO - Train size: 3,060 | Test size: 765
+2025-11-20 22:36:01,635 - INFO - Training model svm
+2025-11-20 22:36:06,514 - INFO - SVM best params: {'clf__C': 0.5, 'clf__loss': 'hinge'}
+2025-11-20 22:36:06,558 - INFO - SVM accuracy: 0.8471
+2025-11-20 22:36:06,639 - INFO - Training model logistic
+2025-11-20 22:36:07,858 - INFO - LOGISTIC best params: {'clf__C': 1.0}
+2025-11-20 22:36:07,898 - INFO - LOGISTIC accuracy: 0.8471
+2025-11-20 22:36:07,974 - INFO - Training model naive_bayes
+2025-11-20 22:36:08,246 - INFO - NAIVE_BAYES accuracy: 0.7686
+2025-11-20 22:36:08,317 - INFO - Training model random_forest
+2025-11-20 22:36:24,880 - INFO - RANDOM_FOREST accuracy: 0.8314
+2025-11-20 22:36:25,060 - INFO - Training model knn
+2025-11-20 22:36:25,474 - INFO - KNN accuracy: 0.7007
+2025-11-20 22:36:25,555 - INFO - Training model lightgbm
+2025-11-20 22:36:29,513 - INFO - LIGHTGBM accuracy: 0.8288
+2025-11-20 23:09:28,535 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-20 23:09:43,773 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-20 23:09:59,119 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-20 23:15:38,003 - INFO - Sentiment training workflow started
+2025-11-20 23:15:38,080 - INFO - Loaded 3,827 labeled rows (pos/neg)
+2025-11-20 23:15:38,802 - INFO - Train size: 3,060 | Test size: 765
+2025-11-20 23:15:38,902 - INFO - Training model svm
+2025-11-20 23:15:43,523 - INFO - SVM best params: {'clf__C': 0.5, 'clf__loss': 'hinge'}
+2025-11-20 23:15:43,570 - INFO - SVM accuracy: 0.8471
+2025-11-20 23:15:43,667 - INFO - Training model logistic
+2025-11-20 23:15:45,076 - INFO - LOGISTIC best params: {'clf__C': 1.0}
+2025-11-20 23:15:45,114 - INFO - LOGISTIC accuracy: 0.8471
+2025-11-20 23:15:45,193 - INFO - Training model naive_bayes
+2025-11-20 23:15:45,481 - INFO - NAIVE_BAYES accuracy: 0.7686
+2025-11-20 23:15:45,562 - INFO - Training model random_forest
+2025-11-20 23:16:02,165 - INFO - RANDOM_FOREST accuracy: 0.8314
+2025-11-20 23:16:02,359 - INFO - Training model knn
+2025-11-20 23:16:02,719 - INFO - KNN accuracy: 0.7007
+2025-11-20 23:16:02,804 - INFO - Training model lightgbm
+2025-11-20 23:16:06,248 - INFO - LIGHTGBM accuracy: 0.8288
+2025-11-21 13:54:12,397 - INFO - Sentiment training workflow started
+2025-11-21 13:54:12,443 - INFO - Loaded 6,270 labeled rows (neu: 2443, neg: 2431, pos: 1396)
+2025-11-21 13:54:13,132 - INFO - Train size: 5,007 | Test size: 1,252
+2025-11-21 13:54:13,293 - INFO - Training model svm
+2025-11-21 13:54:18,008 - INFO - SVM best params: {'clf__C': 0.5, 'clf__loss': 'squared_hinge'}
+2025-11-21 13:54:18,050 - INFO - SVM accuracy: 0.7931
+2025-11-21 13:54:18,129 - INFO - Training model logistic
+2025-11-21 13:54:19,991 - INFO - LOGISTIC best params: {'clf__C': 2.0}
+2025-11-21 13:54:20,031 - INFO - LOGISTIC accuracy: 0.7899
+2025-11-21 13:54:20,114 - INFO - Training model naive_bayes
+2025-11-21 13:54:20,456 - INFO - NAIVE_BAYES accuracy: 0.7412
+2025-11-21 13:54:20,533 - INFO - Training model random_forest
+2025-11-21 13:54:53,136 - INFO - RANDOM_FOREST accuracy: 0.7612
+2025-11-21 13:54:53,342 - INFO - Training model knn
+2025-11-21 13:54:53,786 - INFO - KNN accuracy: 0.4225
+2025-11-21 13:54:53,865 - INFO - Training model lightgbm
+2025-11-21 13:55:00,404 - INFO - LIGHTGBM accuracy: 0.7652
+2025-11-21 13:59:02,094 - INFO - Sentiment training workflow started
+2025-11-21 13:59:02,142 - INFO - Loaded 3,827 labeled rows (neg: 2431, pos: 1396)
+2025-11-21 13:59:02,720 - INFO - Train size: 3,060 | Test size: 765
+2025-11-21 13:59:02,786 - INFO - Training model svm
+2025-11-21 13:59:07,148 - INFO - SVM best params: {'clf__C': 0.5, 'clf__loss': 'hinge'}
+2025-11-21 13:59:07,184 - INFO - SVM accuracy: 0.8471
+2025-11-21 13:59:07,250 - INFO - Training model logistic
+2025-11-21 13:59:08,083 - INFO - LOGISTIC best params: {'clf__C': 1.0}
+2025-11-21 13:59:08,117 - INFO - LOGISTIC accuracy: 0.8471
+2025-11-21 13:59:08,184 - INFO - Training model naive_bayes
+2025-11-21 13:59:08,453 - INFO - NAIVE_BAYES accuracy: 0.7686
+2025-11-21 13:59:08,523 - INFO - Training model random_forest
+2025-11-21 13:59:23,449 - INFO - RANDOM_FOREST accuracy: 0.8314
+2025-11-21 13:59:23,627 - INFO - Training model knn
+2025-11-21 13:59:23,941 - INFO - KNN accuracy: 0.7007
+2025-11-21 13:59:24,011 - INFO - Training model lightgbm
+2025-11-21 13:59:27,340 - INFO - LIGHTGBM accuracy: 0.8288
+2025-11-25 02:01:14,054 - INFO - Sentiment training workflow started
+2025-11-25 02:01:14,160 - INFO - Loaded 7,425 labeled rows (pos: 4617, neg: 2808)
+2025-11-25 02:01:15,466 - INFO - Train size: 5,910 | Test size: 1,478
+2025-11-25 02:01:15,775 - INFO - Training model svm
+2025-11-25 02:01:21,669 - INFO - SVM best params: {'clf__C': 0.5, 'clf__loss': 'squared_hinge'}
+2025-11-25 02:01:21,745 - INFO - SVM accuracy: 0.9249
+2025-11-25 02:01:21,912 - INFO - Training model logistic
+2025-11-25 02:01:23,872 - INFO - LOGISTIC best params: {'clf__C': 2.0}
+2025-11-25 02:01:23,960 - INFO - LOGISTIC accuracy: 0.9242
+2025-11-25 02:01:24,098 - INFO - Training model naive_bayes
+2025-11-25 02:01:24,633 - INFO - NAIVE_BAYES accuracy: 0.8877
+2025-11-25 02:01:24,771 - INFO - Training model random_forest
+2025-11-25 02:02:03,531 - INFO - RANDOM_FOREST accuracy: 0.9039
+2025-11-25 02:02:03,809 - INFO - Training model knn
+2025-11-25 02:02:04,601 - INFO - KNN accuracy: 0.6265
+2025-11-25 02:02:04,762 - INFO - Training model lightgbm
+2025-11-25 02:02:10,340 - INFO - LIGHTGBM accuracy: 0.9181
+2025-11-25 02:53:27,810 - INFO - Sentiment training workflow started
+2025-11-25 02:53:27,971 - INFO - Loaded 7,425 labeled rows (pos: 4617, neg: 2808)
+2025-11-25 02:53:29,494 - INFO - Train size: 5,910 | Test size: 1,478
+2025-11-25 02:53:29,718 - INFO - Training model svm
+2025-11-25 02:53:35,729 - INFO - SVM best params: {'clf__C': 0.5, 'clf__loss': 'squared_hinge'}
+2025-11-25 02:53:35,837 - INFO - SVM accuracy: 0.9249
+2025-11-25 02:53:36,103 - INFO - Training model logistic
+2025-11-25 02:53:38,107 - INFO - LOGISTIC best params: {'clf__C': 2.0}
+2025-11-25 02:53:38,236 - INFO - LOGISTIC accuracy: 0.9242
+2025-11-25 02:53:38,398 - INFO - Training model naive_bayes
+2025-11-25 02:53:39,171 - INFO - NAIVE_BAYES accuracy: 0.8877
+2025-11-25 02:53:39,407 - INFO - Training model random_forest
+2025-11-25 02:54:19,192 - INFO - RANDOM_FOREST accuracy: 0.9039
+2025-11-25 02:54:19,477 - INFO - Training model knn
+2025-11-25 02:54:20,327 - INFO - KNN accuracy: 0.6265
+2025-11-25 02:54:20,484 - INFO - Training model lightgbm
+2025-11-25 02:54:25,632 - INFO - LIGHTGBM accuracy: 0.9181
+2025-11-25 03:24:31,513 - INFO - Sentiment training workflow started
+2025-11-25 03:24:34,023 - INFO - Loaded 7,425 labeled rows (pos: 4617, neg: 2808)
+2025-11-25 03:24:37,462 - INFO - Train size: 5,910 | Test size: 1,478
+2025-11-25 03:26:01,307 - INFO - Sentiment training workflow started
+2025-11-25 03:26:01,613 - INFO - Loaded 7,425 labeled rows (pos: 4617, neg: 2808)
+2025-11-25 03:26:03,055 - INFO - Train size: 5,910 | Test size: 1,478
+2025-11-25 03:26:03,365 - INFO - Training model svm
+2025-11-25 03:26:08,803 - INFO - SVM best params: {'clf__C': 0.5, 'clf__loss': 'squared_hinge'}
+2025-11-25 03:26:08,919 - INFO - SVM accuracy: 0.9249
+2025-11-25 03:26:09,081 - INFO - Training model logistic
+2025-11-25 03:26:11,186 - INFO - LOGISTIC best params: {'clf__C': 2.0}
+2025-11-25 03:26:11,262 - INFO - LOGISTIC accuracy: 0.9242
+2025-11-25 03:26:11,427 - INFO - Training model naive_bayes
+2025-11-25 03:26:12,032 - INFO - NAIVE_BAYES accuracy: 0.8877
+2025-11-25 03:26:12,181 - INFO - Training model random_forest
+2025-11-25 03:27:41,280 - INFO - Sentiment training workflow started
+2025-11-25 03:27:43,269 - INFO - Loaded 7,425 labeled rows (pos: 4617, neg: 2808)
+2025-11-25 03:27:47,291 - INFO - Train size: 5,910 | Test size: 1,478
+2025-11-25 03:30:00,320 - INFO - Sentiment training workflow started
+2025-11-25 03:30:00,383 - INFO - Loaded 7,425 labeled rows (pos: 4617, neg: 2808)
+2025-11-25 03:30:07,832 - INFO - Sentiment training workflow started
+2025-11-25 03:30:08,027 - INFO - Loaded 7,425 labeled rows (pos: 4617, neg: 2808)
+2025-11-25 03:30:09,282 - INFO - Train size: 5,910 | Test size: 1,478
+2025-11-25 03:30:09,600 - INFO - Training model svm
+2025-11-25 03:30:14,843 - INFO - SVM best params: {'clf__C': 0.5, 'clf__loss': 'squared_hinge'}
+2025-11-25 03:30:14,915 - INFO - SVM accuracy: 0.9249
+2025-11-25 03:30:15,049 - INFO - Training model logistic
+2025-11-25 03:30:16,974 - INFO - LOGISTIC best params: {'clf__C': 2.0}
+2025-11-25 03:30:17,040 - INFO - LOGISTIC accuracy: 0.9242
+2025-11-25 03:30:17,172 - INFO - Training model naive_bayes
+2025-11-25 03:30:17,673 - INFO - NAIVE_BAYES accuracy: 0.8877
+2025-11-25 03:30:17,806 - INFO - Training model random_forest
+2025-11-25 03:30:54,332 - INFO - RANDOM_FOREST accuracy: 0.9039
+2025-11-25 03:30:54,611 - INFO - Training model knn
+2025-11-25 03:30:55,361 - INFO - KNN accuracy: 0.6265
+2025-11-25 03:30:55,522 - INFO - Training model lightgbm
+2025-11-25 03:31:00,717 - INFO - LIGHTGBM accuracy: 0.9181
+2025-11-25 03:34:28,631 - INFO - Sentiment training workflow started
+2025-11-25 03:34:28,683 - INFO - Loaded 7,425 labeled rows (pos: 4617, neg: 2808)
+2025-11-25 03:34:29,809 - INFO - Train size: 5,910 | Test size: 1,478
+2025-11-25 03:34:29,909 - INFO - Training model svm
+2025-11-25 03:34:34,852 - INFO - SVM best params: {'clf__C': 0.5, 'clf__loss': 'squared_hinge'}
+2025-11-25 03:34:34,942 - INFO - SVM accuracy: 0.9249
+2025-11-25 03:34:35,078 - INFO - Training model logistic
+2025-11-25 03:34:36,922 - INFO - LOGISTIC best params: {'clf__C': 2.0}
+2025-11-25 03:34:37,005 - INFO - LOGISTIC accuracy: 0.9242
+2025-11-25 03:34:37,143 - INFO - Training model naive_bayes
+2025-11-25 03:34:37,644 - INFO - NAIVE_BAYES accuracy: 0.8877
+2025-11-25 03:34:37,785 - INFO - Training model random_forest
+2025-11-25 03:35:10,797 - INFO - RANDOM_FOREST accuracy: 0.9039
+2025-11-25 03:35:11,034 - INFO - Training model knn
+2025-11-25 03:35:11,741 - INFO - KNN accuracy: 0.6265
+2025-11-25 03:35:11,866 - INFO - Training model lightgbm
+2025-11-25 03:35:16,372 - INFO - LIGHTGBM accuracy: 0.9181
+2025-11-25 03:39:03,933 - INFO - Sentiment training workflow started
+2025-11-25 03:39:03,984 - INFO - Loaded 7,425 labeled rows (pos: 4617, neg: 2808)
+2025-11-25 03:39:05,183 - INFO - Train size: 5,910 | Test size: 1,478
+2025-11-25 03:39:05,270 - INFO - Training model svm
+2025-11-25 03:39:10,056 - INFO - SVM best params: {'clf__C': 0.5, 'clf__loss': 'squared_hinge'}
+2025-11-25 03:39:10,126 - INFO - SVM accuracy: 0.9249
+2025-11-25 03:39:10,250 - INFO - Training model logistic
+2025-11-25 03:39:11,683 - INFO - LOGISTIC best params: {'clf__C': 2.0}
+2025-11-25 03:39:11,741 - INFO - LOGISTIC accuracy: 0.9242
+2025-11-25 03:39:11,856 - INFO - Training model naive_bayes
+2025-11-25 03:39:12,287 - INFO - NAIVE_BAYES accuracy: 0.8877
+2025-11-25 03:39:12,419 - INFO - Training model random_forest
+2025-11-25 03:39:47,034 - INFO - RANDOM_FOREST accuracy: 0.9039
+2025-11-25 03:39:47,292 - INFO - Training model knn
+2025-11-25 03:39:47,975 - INFO - KNN accuracy: 0.6265
+2025-11-25 03:39:48,107 - INFO - Training model lightgbm
+2025-11-25 03:39:52,365 - INFO - LIGHTGBM accuracy: 0.9181
+2025-11-25 11:04:54,779 - INFO - Sentiment training workflow started
+2025-11-25 11:04:54,847 - INFO - Loaded 7,425 labeled rows (pos: 4617, neg: 2808)
+2025-11-25 11:04:55,960 - INFO - Train size: 5,910 | Test size: 1,478
+2025-11-25 11:04:56,132 - INFO - Training model svm
+2025-11-25 11:05:00,883 - INFO - SVM best params: {'clf__C': 0.5, 'clf__loss': 'squared_hinge'}
+2025-11-25 11:05:00,964 - INFO - SVM accuracy: 0.9249
+2025-11-25 11:05:01,117 - INFO - Training model logistic
+2025-11-25 11:05:02,527 - INFO - LOGISTIC best params: {'clf__C': 2.0}
+2025-11-25 11:05:02,586 - INFO - LOGISTIC accuracy: 0.9242
+2025-11-25 11:05:02,724 - INFO - Training model naive_bayes
+2025-11-25 11:05:03,170 - INFO - NAIVE_BAYES accuracy: 0.8877
+2025-11-25 11:05:03,289 - INFO - Training model random_forest
+2025-11-25 11:05:34,777 - INFO - RANDOM_FOREST accuracy: 0.9039
+2025-11-25 11:05:35,035 - INFO - Training model knn
+2025-11-25 11:05:35,686 - INFO - KNN accuracy: 0.6265
+2025-11-25 11:05:35,819 - INFO - Training model lightgbm
+2025-11-25 11:05:40,732 - INFO - LIGHTGBM accuracy: 0.9181
+2025-11-25 12:47:19,166 - INFO - Sentiment training workflow started
+2025-11-25 12:47:19,235 - INFO - Loaded 7,425 labeled rows (pos: 4617, neg: 2808)
+2025-11-25 12:47:20,251 - INFO - Train size: 5,910 | Test size: 1,478
+2025-11-25 12:47:20,410 - INFO - Training model svm
+2025-11-25 12:47:25,406 - INFO - SVM best params: {'clf__C': 0.5, 'clf__loss': 'squared_hinge'}
+2025-11-25 12:47:25,464 - INFO - SVM accuracy: 0.9249
+2025-11-25 12:47:25,590 - INFO - Training model logistic
+2025-11-25 12:47:26,850 - INFO - LOGISTIC best params: {'clf__C': 2.0}
+2025-11-25 12:47:26,915 - INFO - LOGISTIC accuracy: 0.9242
+2025-11-25 12:47:27,017 - INFO - Training model naive_bayes
+2025-11-25 12:47:27,444 - INFO - NAIVE_BAYES accuracy: 0.8877
+2025-11-25 12:47:27,565 - INFO - Training model random_forest
+2025-11-25 12:47:57,137 - INFO - RANDOM_FOREST accuracy: 0.9039
+2025-11-25 12:47:57,373 - INFO - Training model knn
+2025-11-25 12:47:58,019 - INFO - KNN accuracy: 0.6265
+2025-11-25 12:47:58,152 - INFO - Training model lightgbm
+2025-11-25 12:48:02,559 - INFO - LIGHTGBM accuracy: 0.9181
+2025-11-25 12:48:08,693 - WARNING - '(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /wonrax/phobert-base-vietnamese-sentiment/resolve/main/tokenizer_config.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001AD7007B810>: Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 4832b641-247b-4894-b3e7-242eb5ad6c78)')' thrown while requesting HEAD https://huggingface.co/wonrax/phobert-base-vietnamese-sentiment/resolve/main/tokenizer_config.json
+2025-11-25 12:48:08,694 - WARNING - Retrying in 1s [Retry 1/5].
+2025-11-25 12:48:09,696 - WARNING - '(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /wonrax/phobert-base-vietnamese-sentiment/resolve/main/tokenizer_config.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001AD706BBBD0>: Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 9dc19693-8bf0-4885-9065-b0f1c6784652)')' thrown while requesting HEAD https://huggingface.co/wonrax/phobert-base-vietnamese-sentiment/resolve/main/tokenizer_config.json
+2025-11-25 12:48:09,696 - WARNING - Retrying in 2s [Retry 2/5].
+2025-11-25 12:48:11,709 - WARNING - '(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /wonrax/phobert-base-vietnamese-sentiment/resolve/main/tokenizer_config.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001ADB261D150>: Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: bac2bc47-b952-424e-a799-2b304b6da01d)')' thrown while requesting HEAD https://huggingface.co/wonrax/phobert-base-vietnamese-sentiment/resolve/main/tokenizer_config.json
+2025-11-25 12:48:11,715 - WARNING - Retrying in 4s [Retry 3/5].
+2025-11-25 12:48:15,717 - WARNING - '(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /wonrax/phobert-base-vietnamese-sentiment/resolve/main/tokenizer_config.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001ADB261E450>: Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 591dbecc-6d76-4cca-b80b-403089bd53dd)')' thrown while requesting HEAD https://huggingface.co/wonrax/phobert-base-vietnamese-sentiment/resolve/main/tokenizer_config.json
+2025-11-25 12:48:15,720 - WARNING - Retrying in 8s [Retry 4/5].
+2025-11-25 12:48:23,721 - WARNING - '(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /wonrax/phobert-base-vietnamese-sentiment/resolve/main/tokenizer_config.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001ADB2620050>: Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 70f42595-d12b-4546-8504-0dc929343629)')' thrown while requesting HEAD https://huggingface.co/wonrax/phobert-base-vietnamese-sentiment/resolve/main/tokenizer_config.json
+2025-11-25 12:48:23,721 - WARNING - Retrying in 8s [Retry 5/5].
+2025-11-25 12:48:31,725 - WARNING - '(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /wonrax/phobert-base-vietnamese-sentiment/resolve/main/tokenizer_config.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001ADB261E5D0>: Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: b3e930b3-ea5c-4739-b705-a194266c7d2d)')' thrown while requesting HEAD https://huggingface.co/wonrax/phobert-base-vietnamese-sentiment/resolve/main/tokenizer_config.json
+2025-11-25 12:48:31,885 - WARNING - '(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /wonrax/phobert-base-vietnamese-sentiment/resolve/main/config.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001ADB263D550>: Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 63f1711e-8be7-4dac-9665-0b2753082fe1)')' thrown while requesting HEAD https://huggingface.co/wonrax/phobert-base-vietnamese-sentiment/resolve/main/config.json
+2025-11-25 12:48:31,885 - WARNING - Retrying in 1s [Retry 1/5].
+2025-11-25 12:48:32,889 - WARNING - '(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /wonrax/phobert-base-vietnamese-sentiment/resolve/main/config.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001ADB2623050>: Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 5dfcd74d-146a-4261-8a54-639da8e3cb2a)')' thrown while requesting HEAD https://huggingface.co/wonrax/phobert-base-vietnamese-sentiment/resolve/main/config.json
+2025-11-25 12:48:32,902 - WARNING - Retrying in 2s [Retry 2/5].
+2025-11-25 12:48:34,907 - WARNING - '(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /wonrax/phobert-base-vietnamese-sentiment/resolve/main/config.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001ADB263FDD0>: Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 7195d57d-2b12-432a-8172-8e317fb866f6)')' thrown while requesting HEAD https://huggingface.co/wonrax/phobert-base-vietnamese-sentiment/resolve/main/config.json
+2025-11-25 12:48:34,907 - WARNING - Retrying in 4s [Retry 3/5].
+2025-11-25 12:48:38,915 - WARNING - '(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /wonrax/phobert-base-vietnamese-sentiment/resolve/main/config.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001ADB263C590>: Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: c0f50f97-684d-48e2-b2a8-4d5cad486e03)')' thrown while requesting HEAD https://huggingface.co/wonrax/phobert-base-vietnamese-sentiment/resolve/main/config.json
+2025-11-25 12:48:38,920 - WARNING - Retrying in 8s [Retry 4/5].
+2025-11-25 12:48:46,927 - WARNING - '(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /wonrax/phobert-base-vietnamese-sentiment/resolve/main/config.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001ADB2818CD0>: Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 0ee20f36-fbef-41d6-b927-974f870408b3)')' thrown while requesting HEAD https://huggingface.co/wonrax/phobert-base-vietnamese-sentiment/resolve/main/config.json
+2025-11-25 12:48:46,928 - WARNING - Retrying in 8s [Retry 5/5].
+2025-11-25 12:48:54,938 - WARNING - '(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /wonrax/phobert-base-vietnamese-sentiment/resolve/main/config.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001ADB2819E50>: Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: edb3e0b5-04fd-4f26-a117-b3674ef4c7d9)')' thrown while requesting HEAD https://huggingface.co/wonrax/phobert-base-vietnamese-sentiment/resolve/main/config.json
+2025-11-25 15:45:07,262 - WARNING - Skipping fsync on Windows for models/sentiment-analysis/phobert-finetuned\checkpoint-2202 (PermissionError): [Errno 13] Permission denied: 'models/sentiment-analysis/phobert-finetuned\\checkpoint-2202'
+2025-11-25 22:13:05,807 - INFO - Sentiment training workflow started
+2025-11-25 22:13:31,805 - INFO - Loaded 9,786 labeled rows (pos: 4617, neg: 2808, neu: 2361)
+2025-11-25 22:14:17,332 - INFO - Train size: 7,768 | Test size: 1,943
+2025-11-25 22:14:22,160 - INFO - Training model svm
+2025-11-25 22:14:27,496 - INFO - SVM best params: {'clf__C': 1.0, 'clf__loss': 'hinge'}
+2025-11-25 22:14:27,567 - INFO - SVM accuracy: 0.8755
+2025-11-25 22:14:27,696 - INFO - Training model logistic
+2025-11-25 22:14:31,664 - INFO - LOGISTIC best params: {'clf__C': 2.0}
+2025-11-25 22:14:31,745 - INFO - LOGISTIC accuracy: 0.8718
+2025-11-25 22:14:31,891 - INFO - Training model naive_bayes
+2025-11-25 22:14:32,467 - INFO - NAIVE_BAYES accuracy: 0.8425
+2025-11-25 22:14:32,609 - INFO - Training model random_forest
+2025-11-25 22:15:34,970 - INFO - RANDOM_FOREST accuracy: 0.8482
+2025-11-25 22:15:35,247 - INFO - Training model knn
+2025-11-25 22:15:36,175 - INFO - KNN accuracy: 0.5497
+2025-11-25 22:15:36,318 - INFO - Training model lightgbm
+2025-11-25 22:15:47,286 - INFO - LIGHTGBM accuracy: 0.8641
+2025-12-04 21:59:24,787 - INFO - Sentiment training workflow started
+2025-12-04 21:59:25,895 - INFO - Loaded 9,786 labeled rows (pos: 4617, neg: 2808, neu: 2361)
+2025-12-04 21:59:31,503 - INFO - Train size: 7,768 | Test size: 1,943
+2025-12-04 21:59:39,113 - INFO - Training model svm
+2025-12-04 21:59:44,189 - INFO - SVM best params: {'clf__C': 1.0, 'clf__loss': 'hinge'}
+2025-12-04 21:59:44,253 - INFO - SVM accuracy: 0.8755
+2025-12-04 21:59:44,389 - INFO - Training model logistic
+2025-12-04 21:59:47,623 - INFO - LOGISTIC best params: {'clf__C': 2.0}
+2025-12-04 21:59:47,688 - INFO - LOGISTIC accuracy: 0.8718
+2025-12-04 21:59:47,835 - INFO - Training model naive_bayes
+2025-12-04 21:59:48,317 - INFO - NAIVE_BAYES accuracy: 0.8425
+2025-12-04 21:59:48,444 - INFO - Training model random_forest
+2025-12-04 22:00:44,895 - INFO - RANDOM_FOREST accuracy: 0.8482
+2025-12-04 22:00:45,184 - INFO - Training model knn
+2025-12-04 22:00:46,093 - INFO - KNN accuracy: 0.5497
+2025-12-04 22:00:46,226 - INFO - Training model lightgbm
+2025-12-04 22:00:56,898 - INFO - LIGHTGBM accuracy: 0.8641
+2025-12-04 22:30:30,388 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-12-04 22:33:41,777 - WARNING - Error while downloading from https://huggingface.co/FPTAI/vibert-base-cased/resolve/main/pytorch_model.bin: HTTPSConnectionPool(host='cas-bridge.xethub.hf.co', port=443): Read timed out.
+Trying to resume download...
+2025-12-05 00:06:28,297 - WARNING - Skipping fsync on Windows for models/sentiment-analysis/vibert-finetuned\checkpoint-1101 (PermissionError): [Errno 13] Permission denied: 'models/sentiment-analysis/vibert-finetuned\\checkpoint-1101'
+2025-12-05 01:38:33,024 - WARNING - Skipping fsync on Windows for models/sentiment-analysis/vibert-finetuned\checkpoint-2202 (PermissionError): [Errno 13] Permission denied: 'models/sentiment-analysis/vibert-finetuned\\checkpoint-2202'
+2025-12-06 22:19:13,409 - INFO - Sentiment training workflow started
+2025-12-06 22:19:13,472 - INFO - Loaded 9,786 labeled rows (pos: 4617, neg: 2808, neu: 2361)
+2025-12-06 22:19:14,767 - INFO - Train size: 7,768 | Test size: 1,943
+2025-12-06 22:19:14,937 - INFO - Training model svm
+2025-12-06 22:19:20,547 - INFO - SVM best params: {'clf__C': 1.0, 'clf__loss': 'hinge'}
+2025-12-06 22:19:20,640 - INFO - SVM accuracy: 0.8755
+2025-12-06 22:19:20,797 - INFO - Training model logistic
+2025-12-06 22:19:24,166 - INFO - LOGISTIC best params: {'clf__C': 2.0}
+2025-12-06 22:19:24,237 - INFO - LOGISTIC accuracy: 0.8718
+2025-12-06 22:19:24,429 - INFO - Training model naive_bayes
+2025-12-06 22:19:24,922 - INFO - NAIVE_BAYES accuracy: 0.8425
+2025-12-06 22:19:25,044 - INFO - Training model random_forest
+2025-12-06 22:20:33,542 - INFO - RANDOM_FOREST accuracy: 0.8482
+2025-12-06 22:20:33,872 - INFO - Training model knn
+2025-12-06 22:20:35,014 - INFO - KNN accuracy: 0.5497
+2025-12-06 22:20:35,171 - INFO - Training model lightgbm
+2025-12-06 22:20:46,793 - INFO - LIGHTGBM accuracy: 0.8641
+2025-12-06 22:20:55,472 - INFO - PhoBERT train split counts: {'pos': 3693, 'neg': 2244, 'neu': 1889}
+2025-12-06 22:20:55,472 - INFO - PhoBERT validation split counts: {'pos': 462, 'neg': 280, 'neu': 236}
+2025-12-06 22:20:55,472 - INFO - PhoBERT test split counts: {'pos': 462, 'neg': 281, 'neu': 236}
+2025-12-06 23:47:51,662 - WARNING - Skipping fsync on Windows for models/sentiment-analysis/phobert-finetuned\checkpoint-979 (PermissionError): [Errno 13] Permission denied: 'models/sentiment-analysis/phobert-finetuned\\checkpoint-979'
+2025-12-07 01:14:09,355 - WARNING - Skipping fsync on Windows for models/sentiment-analysis/phobert-finetuned\checkpoint-1958 (PermissionError): [Errno 13] Permission denied: 'models/sentiment-analysis/phobert-finetuned\\checkpoint-1958'
+2025-12-07 01:21:08,318 - INFO - PhoBERT validation metrics: {'eval_loss': 0.3690992593765259, 'eval_accuracy': 0.8936605316973415, 'eval_f1_weighted': 0.8938514919143787, 'eval_runtime': 209.8866, 'eval_samples_per_second': 4.66, 'eval_steps_per_second': 0.586, 'epoch': 2.0}
+2025-12-07 01:21:08,318 - INFO - PhoBERT test metrics: {'test_loss': 0.3899776041507721, 'test_accuracy': 0.891726251276813, 'test_f1_weighted': 0.8916273483070769, 'test_runtime': 207.8248, 'test_samples_per_second': 4.711, 'test_steps_per_second': 0.592, 'epoch': 2.0}
+2025-12-07 01:21:08,745 - INFO - ViBERT train split counts: {'pos': 3693, 'neg': 2244, 'neu': 1889}
+2025-12-07 01:21:08,745 - INFO - ViBERT validation split counts: {'pos': 462, 'neg': 280, 'neu': 236}
+2025-12-07 01:21:08,745 - INFO - ViBERT test split counts: {'pos': 462, 'neg': 281, 'neu': 236}
+2025-12-07 02:52:27,905 - WARNING - Skipping fsync on Windows for models/sentiment-analysis/vibert-finetuned\checkpoint-979 (PermissionError): [Errno 13] Permission denied: 'models/sentiment-analysis/vibert-finetuned\\checkpoint-979'
+2025-12-07 04:15:33,383 - WARNING - Skipping fsync on Windows for models/sentiment-analysis/vibert-finetuned\checkpoint-1958 (PermissionError): [Errno 13] Permission denied: 'models/sentiment-analysis/vibert-finetuned\\checkpoint-1958'
+2025-12-07 04:22:11,158 - INFO - ViBERT validation metrics: {'eval_loss': 0.3326243758201599, 'eval_accuracy': 0.8967280163599182, 'eval_f1_weighted': 0.8963311993291122, 'eval_runtime': 197.4526, 'eval_samples_per_second': 4.953, 'eval_steps_per_second': 0.623, 'epoch': 2.0}
+2025-12-07 04:22:11,159 - INFO - ViBERT test metrics: {'test_loss': 0.44464993476867676, 'test_accuracy': 0.8733401430030644, 'test_f1_weighted': 0.8730065594931797, 'test_runtime': 199.5921, 'test_samples_per_second': 4.905, 'test_steps_per_second': 0.616, 'epoch': 2.0}

@@ -1,0 +1,9 @@
+model,accuracy,best_params,f1_weighted,source,artifact_path,timestamp
+svm,0.8754503345342254,"{""clf__C"": 1.0, ""clf__loss"": ""hinge""}",,,,
+logistic,0.871847658260422,"{""clf__C"": 2.0}",,,,
+naive_bayes,0.8425115800308801,{},,,,
+random_forest,0.8481729284611426,{},,,,
+knn,0.5496654657745754,{},,,,
+lightgbm,0.8641276376737005,{},,,,
+phobert_finetuned_test,0.891726251276813,,0.8916273483070769,evaluate_phobert,models\sentiment-analysis\phobert-finetuned,2025-12-07T12:56:24
+vibert_finetuned_test,0.8733401430030644,,0.8730065594931797,evaluate_vibert,models\sentiment-analysis\vibert-finetuned,2025-12-07T12:56:46
